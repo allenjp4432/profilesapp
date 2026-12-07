@@ -1,28 +1,31 @@
 {
   "name": "profilesapp",
-  "version": "1.0.0",
-  "description": "This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.",
-  "main": "vite.config.js",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
   },
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/allenjp4432/profilesapp.git"
-  },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "type": "commonjs",
-  "bugs": {
-    "url": "https://github.com/allenjp4432/profilesapp/issues"
-  },
-  "homepage": "https://github.com/allenjp4432/profilesapp#readme",
   "dependencies": {
-    "package.json": "^2.0.1"
+    "aws-amplify": "^6.22.2",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
   },
   "devDependencies": {
     "@aws-amplify/backend": "^1.25.1",
-    "@aws-amplify/backend-cli": "^1.10.1"
+    "@aws-amplify/backend-cli": "^1.10.1",
+    "@vitejs/plugin-react": "^4.3.4",
+    "aws-cdk": "^2.1000.0",
+    "aws-cdk-lib": "^2.268.0",
+    "constructs": "^10.8.1",
+    "esbuild": "^0.28.2",
+    "tsx": "^4.23.15",
+    "typescript": "^5.9.3",
+    "vite": "^6.0.0"
+  },
+  "allowScripts": {
+    "@aws-amplify/hosting@1.0.1": true
   }
 }
